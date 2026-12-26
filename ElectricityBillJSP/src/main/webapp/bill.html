@@ -1,0 +1,65 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Electricity Bill Calculator</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            background-color: #eef2f7;
+            padding: 40px;
+        }
+
+        .container {
+            background: white;
+            width: 400px;
+            margin: auto;
+            padding: 25px;
+            border-radius: 10px;
+        }
+
+        input {
+            width: 95%;
+            padding: 9px;
+            margin: 8px 0 15px;
+        }
+
+        button {
+            background-color: #24577a;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h2>Electricity Bill Calculator</h2>
+
+    <form action="result.jsp" method="post">
+
+        <label>Consumer Number:</label>
+        <input type="text" name="consumer"
+               placeholder="Enter consumer number">
+
+        <label>Tariff per Unit (Rs.):</label>
+        <input type="number" step="0.01" name="price"
+               placeholder="Enter tariff per unit">
+
+        <label>Units Consumed:</label>
+        <input type="number" name="quantity"
+               placeholder="Enter units consumed">
+
+        <button type="submit">Calculate Bill</button>
+
+    </form>
+
+</div>
+
+</body>
+</html>

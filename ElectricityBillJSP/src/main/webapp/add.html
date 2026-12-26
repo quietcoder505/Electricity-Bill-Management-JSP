@@ -1,0 +1,40 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Add Electricity Consumer</title>
+</head>
+<body>
+
+    <h2>Electricity Bill Management System</h2>
+    <h3>Enter Consumer Details</h3>
+
+    <form action="add.jsp" method="post">
+
+        <label>Consumer Number:</label>
+        <input type="text" name="consumerNo" required>
+        <br><br>
+
+        <label>Units Consumed:</label>
+        <input type="number" name="units" min="0" required>
+        <br><br>
+
+        <label>Tariff Per Unit:</label>
+        <input type="number" name="tariff"
+               min="0" step="0.01" required>
+        <br><br>
+
+        <label>Billing Month:</label>
+        <input type="text" name="billMonth"
+               placeholder="December 2026" required>
+        <br><br>
+
+        <input type="submit" value="Calculate and Save Bill">
+
+    </form>
+
+    <br>
+    <a href="list.jsp">View All Consumer Records</a>
+
+</body>
+</html>

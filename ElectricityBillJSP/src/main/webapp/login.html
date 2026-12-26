@@ -1,0 +1,61 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Electricity Consumer Login</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            background-color: #eef2f7;
+            padding: 40px;
+        }
+
+        .container {
+            background: white;
+            width: 400px;
+            margin: auto;
+            padding: 25px;
+            border-radius: 10px;
+        }
+
+        input {
+            width: 95%;
+            padding: 10px;
+            margin: 10px 0 20px;
+        }
+
+        button {
+            background-color: #24577a;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h2>Electricity Consumer Login</h2>
+
+    <form action="save.jsp" method="post">
+
+        <label>Username:</label>
+        <input type="text" name="username"
+               placeholder="Enter your name" required>
+
+        <label>Billing Month:</label>
+        <input type="text" name="month"
+               placeholder="Enter billing month" required>
+
+        <button type="submit">Login</button>
+
+    </form>
+
+</div>
+
+</body>
+</html>

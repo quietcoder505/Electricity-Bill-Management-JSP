@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Electricity Bill Details</title>
+</head>
+<body>
+
+    <h2>Electricity Consumption Details</h2>
+
+    <form action="jstlResult.jsp" method="post">
+
+        <label>Consumer Number:</label>
+        <input type="text" name="consumerNo" required>
+        <br><br>
+
+        <label>Consumer Name:</label>
+        <input type="text" name="consumerName" required>
+        <br><br>
+
+        <label>Billing Month:</label>
+        <input type="text" name="month" required>
+        <br><br>
+
+        <label>Rate per Unit (Rs.):</label>
+        <input type="number" name="rate" step="0.01" min="0.01" required>
+        <br><br>
+
+        <h3>Monthly Electricity Consumption</h3>
+
+        <label>Month 1 Units:</label>
+        <input type="number" name="units" min="0" required>
+        <br><br>
+
+        <label>Month 2 Units:</label>
+        <input type="number" name="units" min="0" required>
+        <br><br>
+
+        <label>Month 3 Units:</label>
+        <input type="number" name="units" min="0" required>
+        <br><br>
+
+        <input type="submit" value="Calculate Electricity Bill">
+
+    </form>
+
+</body>
+</html>
